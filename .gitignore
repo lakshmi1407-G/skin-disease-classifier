@@ -1,0 +1,7 @@
+models/
+data/
+logs/
+__pycache__/
+*.h5
+*.pt
+*.pyc
